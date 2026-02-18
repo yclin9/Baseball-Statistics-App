@@ -1,0 +1,35 @@
+{
+    "name": "MLB",
+    "players": [
+        {
+            "name": "Aaron Judge",
+            "team": "Yankees",
+            "position": "CF",
+            "battingStats": {
+                "hit": 0,
+                "homeRun": 0,
+                "plateAppearance": 0
+            },
+            "pitchingStats": {
+                "strikeOut": 0,
+                "hit": 0,
+                "earnedRun": 0
+            }
+        },
+        {
+            "name": "Yu Darvish",
+            "team": "Padres",
+            "position": "P",
+            "battingStats": {
+                "hit": 0,
+                "homeRun": 0,
+                "plateAppearance": 0
+            },
+            "pitchingStats": {
+                "strikeOut": 0,
+                "hit": 0,
+                "earnedRun": 0
+            }
+        }
+    ]
+}

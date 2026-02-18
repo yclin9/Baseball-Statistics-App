@@ -1,0 +1,44 @@
+{
+    "players": [{
+        "pitchingStats": {
+            "BB": 0,
+            "HLD": 0,
+            "SV": 0,
+            "G": 0,
+            "H": 0,
+            "IBB": 0,
+            "HR": 0,
+            "L": 0,
+            "GS": 0,
+            "ER": 0,
+            "outsPitched": 0,
+            "R": 0,
+            "W": 0,
+            "HBP": 0,
+            "SO": 0
+        },
+        "name": "Shohei Ohtani",
+        "battingStats": {
+            "BB": 0,
+            "AB": 1,
+            "H": 1,
+            "IBB": 0,
+            "HR": 0,
+            "3B": 0,
+            "SB": 0,
+            "2B": 0,
+            "CS": 0,
+            "PA": 1,
+            "1B": 1,
+            "R": 0,
+            "SF": 0,
+            "SH": 0,
+            "HBP": 0,
+            "RBI": 1,
+            "SO": 0
+        },
+        "team": "Dodgers",
+        "position": "P"
+    }],
+    "name": "League"
+}

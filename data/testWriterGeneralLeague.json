@@ -1,0 +1,87 @@
+{
+    "players": [
+        {
+            "pitchingStats": {
+                "BB": 0,
+                "HLD": 0,
+                "SV": 0,
+                "G": 0,
+                "H": 0,
+                "IBB": 0,
+                "HR": 0,
+                "L": 0,
+                "GS": 0,
+                "ER": 0,
+                "outsPitched": 0,
+                "R": 0,
+                "W": 0,
+                "HBP": 0,
+                "SO": 0
+            },
+            "name": "Aaron Judge",
+            "battingStats": {
+                "BB": 0,
+                "AB": 0,
+                "H": 0,
+                "IBB": 0,
+                "HR": 0,
+                "3B": 0,
+                "SB": 0,
+                "2B": 0,
+                "CS": 0,
+                "PA": 0,
+                "1B": 0,
+                "R": 0,
+                "SF": 0,
+                "SH": 0,
+                "HBP": 0,
+                "RBI": 0,
+                "SO": 0
+            },
+            "team": "Yankees",
+            "position": "OF"
+        },
+        {
+            "pitchingStats": {
+                "BB": 0,
+                "HLD": 0,
+                "SV": 0,
+                "G": 0,
+                "H": 0,
+                "IBB": 0,
+                "HR": 0,
+                "L": 0,
+                "GS": 0,
+                "ER": 0,
+                "outsPitched": 0,
+                "R": 0,
+                "W": 0,
+                "HBP": 0,
+                "SO": 0
+            },
+            "name": "Yu Darvish",
+            "battingStats": {
+                "BB": 0,
+                "AB": 0,
+                "H": 0,
+                "IBB": 0,
+                "HR": 0,
+                "3B": 0,
+                "SB": 0,
+                "2B": 0,
+                "CS": 0,
+                "PA": 0,
+                "1B": 0,
+                "R": 0,
+                "SF": 0,
+                "SH": 0,
+                "HBP": 0,
+                "RBI": 0,
+                "SO": 0
+            },
+            "team": "Padres",
+            "position": "P"
+        }
+    ],
+    "name": "MLB"
+}
