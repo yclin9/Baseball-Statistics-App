@@ -2,7 +2,7 @@
 
 ## What will the application do
 
-Therefore, I am designing an application that record, track, and evaluate the performance of baseball players in a baseball league. Users can enter the results in each plate appearance (PA) or search for the stats for the players. Some data include:
+This application can record, track, and evaluate the performance of baseball players in a baseball league. Users can enter the results in each plate appearance (PA) or search for the stats for the players. Some data include:
 - *Name*
 - *Team*
 - *Position*
